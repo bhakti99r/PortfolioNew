@@ -1,0 +1,17 @@
+.sections {
+  &__container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  &__img {
+    clip-path: circle(34% at 47% 39%);
+    cursor: pointer;
+
+    img {
+      background: linear-gradient(45deg, rgb(189 127 110), rgb(55 26 120));
+    }
+  }
+}
